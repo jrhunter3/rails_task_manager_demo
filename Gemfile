@@ -22,7 +22,7 @@ gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
 
 # State machine
-gem "aasm", "~> 5.5"
+gem "aasm", "~> 6.0"
 
 # Background jobs
 gem "sidekiq", "~> 8.0"
